@@ -1,1 +1,1 @@
-export { PdfHeaderIdentity } from "./PdfHeaderIdentity";
+export { PdfHeaderIdentity } from "./PdfHeaderIdentity.js";

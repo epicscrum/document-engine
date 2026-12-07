@@ -1,2 +1,2 @@
-export * from "./filenames";
-export * from "./print";
+export * from "./filenames.js";
+export * from "./print.js";
